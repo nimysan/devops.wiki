@@ -1,7 +1,7 @@
 # 基础查询
 
 `
-GET /openapiprod/openapilog/_search
+> GET /openapiprod/openapilog/_search
 {
   "query": {
     "match_all": {}
