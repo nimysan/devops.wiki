@@ -2,6 +2,12 @@
  
 >  [Filebeat5.5使用文档](https://www.elastic.co/guide/en/beats/filebeat/5.5/console-output.html)
 
+>  [Elastic Stack 7.0.0](https://www.elastic.co/cn/solutions/)
+
+***
+常用工具和命令:
+> 下载 curl -L -O https://artifacts.elastic.co/downloads/beats/metricbeat/metricbeat-7.0.0-darwin-x86_64.tar.gz
+
 ```
 针对index openapiprod的type  openapilog做查询
 GET /openapiprod/openapilog/_search  
